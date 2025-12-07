@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Maven: org.netbeans.external:AbsoluteLayout:RELEASE270">
+    <archive path="/home/maria-julia/.m2/repository/org/netbeans/external/AbsoluteLayout/RELEASE270/AbsoluteLayout-RELEASE270.jar" />
+  </library>
+  <library name="Maven: com.mysql:mysql-connector-j:8.3.0">
+    <archive path="/home/maria-julia/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar" />
+  </library>
+  <library name="Maven: com.google.protobuf:protobuf-java:3.25.1">
+    <archive path="/home/maria-julia/.m2/repository/com/google/protobuf/protobuf-java/3.25.1/protobuf-java-3.25.1.jar" />
+  </library>
+</eclipse-userlibraries>
+
