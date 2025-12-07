@@ -1,7 +1,5 @@
 package br.edu.imepac.clinica.screens;
 
-import br.edu.imepac.clinica.screens.TelaListagemPessoas;
-
 import javax.swing.*;
 import javax.swing.*;
 import java.awt.*;
